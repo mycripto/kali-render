@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: kali-container
+    env:
+      PERSISTENT_PATH: /persistent
+    docker:
+      volumes:
+        - persistent:/persistent
+    healthCheck:
+      enabled: false
